@@ -1,0 +1,17 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+import htm from 'https://esm.sh/htm@3.1.1';
+import Navbar from './components/Navbar.jsx';
+import SectionTitle from './components/SectionTitle.jsx';
+
+const html = htm.bind(React.createElement);
+const features = ['Live AI cohort classes in Hindi','Hands-on projects with mentorship','Job-ready portfolio and interview prep'];
+const testimonials = [{ name: 'Aarav Singh', role: 'Data Analyst', text: 'I switched careers in 5 months. The Hindi explanations made AI finally click for me.' },{ name: 'Kavya Sharma', role: 'B.Tech Student', text: 'From zero to building ML projects confidently. Mentors are super supportive.' },{ name: 'Imran Khan', role: 'Freelancer', text: 'The best part is practical guidance. I landed my first AI freelance client.' }];
+const pricing = [{ plan: 'Starter', price: '₹2,999/mo', points: ['Weekly live classes', 'Community access', 'Monthly projects'] },{ plan: 'Pro', price: '₹5,999/mo', points: ['Everything in Starter', '1:1 mentor review', 'Career roadmap'], featured: true },{ plan: 'Elite', price: '₹9,999/mo', points: ['Everything in Pro', 'Job referrals support', 'Mock interviews'] }];
+const faqs = [['Is this beginner friendly?', 'Yes. We start from fundamentals and gradually build to production AI projects.'],['Do I need coding experience?', 'Basic programming helps, but we provide prep modules for complete beginners.'],['Are classes recorded?', 'Yes, all live classes are recorded and available for revision anytime.']];
+const fadeInUp = { hidden: { opacity: 0, y: 24 }, show: (i = 0) => ({ opacity: 1, y: 0, transition: { delay: i * 0.08, duration: 0.55 } }) };
+
+export default function App() { return html`<div className="min-h-screen bg-slate-950 text-slate-100"><${Navbar} /><main>
+<section id="hero" className="relative overflow-hidden py-20 sm:py-28"><div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top_right,_rgba(124,58,237,0.35),_transparent_45%),radial-gradient(circle_at_bottom_left,_rgba(14,165,233,0.25),_transparent_40%)]" /><div className="mx-auto w-full max-w-7xl px-4 text-center sm:px-6 lg:px-8"><${motion.h1} initial=${{ opacity: 0, y: 24 }} animate=${{ opacity: 1, y: 0 }} transition=${{ duration: 0.65 }} className="mx-auto max-w-4xl text-4xl font-black leading-tight text-white sm:text-6xl">Learn AI in <span className="bg-gradient-to-r from-violet-300 to-cyan-300 bg-clip-text text-transparent">Hindi</span>, Build Global-Ready Skills<//></div></section>
+<section id="features" className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8"><${SectionTitle} overline="Features" title="Built for ambitious Hindi learners" subtitle="From basics to deployment, everything is crafted for clarity, speed, and outcomes." /><div className="grid gap-6 md:grid-cols-3">${features.map((f,i)=>html`<${motion.article} key=${f} variants=${fadeInUp} initial="hidden" whileInView="show" viewport=${{once:true}} custom=${i} className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur"><h3 className="text-lg font-semibold text-white">${f}</h3></${motion.article}>`)}</div></section>
+</main><footer id="cta" className="border-t border-white/10 bg-slate-900/60 py-14"><div className="mx-auto w-full max-w-7xl px-4 text-center sm:px-6 lg:px-8"><h2 className="text-3xl font-bold text-white sm:text-4xl">Ready to become an AI professional?</h2></div></footer></div>`; }

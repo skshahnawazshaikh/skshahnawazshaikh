@@ -1,0 +1,12 @@
+{
+  "name": "replygen-ai-webapp",
+  "version": "1.0.0",
+  "description": "ReplyGen AI micro-SaaS landing page and demo for WhatsApp/Instagram auto replies.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "check": "node --check src/app.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

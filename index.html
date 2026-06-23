@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ReplyGen AI helps Indian local businesses generate WhatsApp and Instagram DM replies from business context." />
+    <title>ReplyGen AI — Auto Replies for Local Businesses</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <nav class="nav">
+          <div class="brand">✨ ReplyGen AI</div>
+          <a href="#demo" class="navCta">Try demo</a>
+        </nav>
+
+        <div class="heroGrid">
+          <div>
+            <div class="eyebrow">⚡ WhatsApp & Instagram Auto-Reply Engine</div>
+            <h1>Turn local business DMs into warm, booking-ready replies.</h1>
+            <p class="lead">ReplyGen AI helps Indian cafes, salons, gyms, boutiques, and service shops answer customer questions using only their approved business context.</p>
+            <div class="actions">
+              <a href="#demo" class="primaryBtn">Generate a reply →</a>
+              <a href="#features" class="secondaryBtn">See features</a>
+            </div>
+            <div class="chips">
+              <span>Salon</span><span>Cafe</span><span>Gym</span><span>Boutique</span><span>Spa</span><span>Restaurant</span>
+            </div>
+          </div>
+
+          <div class="phoneCard" aria-label="Sample Instagram DM conversation">
+            <div class="phoneHeader">Instagram DM</div>
+            <div class="bubble incoming">Sunday ko bridal makeup ka slot milega?</div>
+            <div class="bubble outgoing">Hii! 😊 Sunday slots available ho sakte hain. Bridal slots jaldi fill ho jaate hain — preferred time share karo, hum booking help kar denge! 📅</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <article class="featureCard">
+          <div class="featureIcon">💬</div>
+          <h2>WhatsApp-ready replies</h2>
+          <p>Generate concise 3–6 line responses that sound like real staff, not a bot.</p>
+        </article>
+        <article class="featureCard">
+          <div class="featureIcon">🏪</div>
+          <h2>Built for Indian SMBs</h2>
+          <p>Works for salons, cafes, gyms, boutiques, spas, and local service shops.</p>
+        </article>
+        <article class="featureCard">
+          <div class="featureIcon">🛡️</div>
+          <h2>Context-grounded answers</h2>
+          <p>If the answer is missing, ReplyGen asks for a phone number instead of guessing.</p>
+        </article>
+      </section>
+
+      <section id="demo" class="demo">
+        <div class="sectionIntro">
+          <p class="eyebrow">Live Prompt Playground</p>
+          <h2>Paste a business context and customer DM.</h2>
+          <p>Use this UI to prototype the ReplyGen workflow before wiring it to Gemini or another backend model.</p>
+        </div>
+
+        <div class="demoGrid">
+          <label class="panel">Business Context
+            <textarea id="businessContext" rows="15"></textarea>
+          </label>
+          <label class="panel">Customer Message
+            <textarea id="customerMessage" rows="15"></textarea>
+          </label>
+          <section class="panel outputPanel">
+            <div class="outputHeader">
+              <span>Generated Reply</span>
+              <button id="copyReply" type="button">Copy</button>
+            </div>
+            <pre id="replyOutput"></pre>
+          </section>
+        </div>
+      </section>
+
+      <section class="workflow">
+        <h2>How it works</h2>
+        <ol>
+          <li>✅ Add the shop’s approved services, timings, policies, and offers.</li>
+          <li>✅ Paste or receive a customer message from WhatsApp or Instagram.</li>
+          <li>✅ Generate a concise reply with matching English or Hinglish tone.</li>
+          <li>✅ Copy the response or connect the same flow to your backend.</li>
+        </ol>
+      </section>
+    </main>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
